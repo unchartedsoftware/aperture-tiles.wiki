@@ -1,3 +1,7 @@
+### Other possible project titles
+* Name after a specific pyramid: Giza, Coba, etc
+
+
 ## What is this?
 The Aperture Mosaic project aims to simplify understanding and characterization of large data sets.  Aperture Mosaic provides a single, consistent tool that can be used to visualize the data at all scales.  This tool can be used whether one needs a broad overview of the entire data set, or a detailed picture of a small section of the data.
 
