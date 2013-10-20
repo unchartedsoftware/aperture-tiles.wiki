@@ -14,3 +14,7 @@ Understanding the data one has in large data sets is a challenging process.  We 
 * [Technology](Technology) - the technical specifics
 * [Examples](Examples)
 * [FAQ](FAQ)
+
+## Future plans
+* [Possible Enhancement Ideas](Enhancements)
+
