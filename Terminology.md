@@ -16,8 +16,17 @@
 
 * Projection
 
+  The *projection* is the transformation used between raw data values and coordinates used when picturing the data.  The two values we see most commonly are:
+
+  * EPSG:4236 - the identity projection.  The values in the raw data are used directly.
+  * EPSG:900913 - otherwise known as the *web mercator* or *[spherical mercator](http://docs.openlayers.org/library/spherical_mercator.html)* projection.  This is used to transform raw longitude/latitude values into cartesian coordinates.  It is valid between -85.0511 and 85.0511 degrees latitude.<br>
+    Note - according to the reference above, we should probably be using EPSG:3857 instead of EPSG:900913
+
+  Other possibilities might include logarithmic scaling, or scaling by the number of standard deviations from the mean.
+
 * Tiling Scheme
 
+  The *tiling scheme* refers to the way bins are arrange in tiles, and the way tiles are arranged across the data domain.  We typically use [TMS](http://wiki.osgeo.org/wiki/Tile_Map_Service_Specification#TileMap_Diagram) to specify the arrangement of tiles.  We arrange bins within a tile in the opposite Y direction (so that (0, 0) is the upper left corner, rather than the lower left), however, so as to better agree with graphics display systems.  Otherwise, we would need to flip tiles before displaying them.
 
 ----------
 [Up](Aperture-Mosaic)
