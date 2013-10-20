@@ -5,6 +5,6 @@ The Aperture Mosaic project aims to simplify understanding and characterization 
 Understanding the data one has in large data sets is a challenging process.  As far as we know, there are currently no tools that allow one to inspect very large data sets at all levels of granularity.
 
 ## The Details
-* [Terminology](wiki/terminology)
-* [Process](wiki/process)
-* [Technology](wiki/technology)
+* [Terminology](terminology)
+* [Process](process)
+* [Technology](technology)
