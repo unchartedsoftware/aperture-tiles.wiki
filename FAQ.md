@@ -7,3 +7,7 @@
     We order the bins with the Y axis reversed from the standard mathematical convention because that is the way most displays work.  When we draw to a screen, the graphic system expects the coordinate (0, 0) to refer to the top left corner, not the bottom left.  If we were to keep the same order with bins as we do with tiles, we would have to flip every tile before rendering it.
 
     In servers that display images, they essentially have this reversal too - the pixels in the image are referenced the same way we reference our bins.  One simply never notices that.
+
+
+----------
+[Up](Aperture-Mosaic)
