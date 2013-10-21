@@ -1,4 +1,4 @@
-* *Pyramid*
+* *Pyramid* or *Tile Set*
 
   A *pyramid* is a group of tiles of a general area.  A pyramid is composed of several *levels*.
 
@@ -27,6 +27,10 @@
 * Tiling Scheme
 
   The *tiling scheme* refers to the way bins are arrange in tiles, and the way tiles are arranged across the data domain.  We typically use [TMS](http://wiki.osgeo.org/wiki/Tile_Map_Service_Specification#TileMap_Diagram) to specify the arrangement of tiles.  We arrange bins within a tile in the opposite Y direction (so that (0, 0) is the upper left corner, rather than the lower left), however, so as to better agree with graphics display systems.  Otherwise, we would need to flip tiles before displaying them.
+
+* Aggregation Function
+
+  In order to transform raw data into tiles, the system needs to know how to combine data in a meaningful way.  We use an *aggregation function* to do this.  The *aggregation function* is merely a function that takes the data pairwise and somehow combines them.  Often, this is a simple sum, but minimum value, maximum value, average, and a host of other things are possible, including functions defined on non-numeric data.
 
 ----------
 [Up](Aperture-Mosaic)
