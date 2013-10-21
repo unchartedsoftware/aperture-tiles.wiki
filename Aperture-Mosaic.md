@@ -10,6 +10,7 @@ Understanding the data one has in large data sets is a challenging process.  We 
 * It can show different levels of maps at what is, at each level, an appropriate level of detail.
 * It provides good compression on the data and efficient transportation of data, with bounded limits to the amount of resources needed.
 * It can be applied to any data for which an *aggregation function* can be defined.
+
 ## The Details
 * [Terminology](Terminology)
 * [Process](Process) - the details of what we are doing, and how
