@@ -1,20 +1,22 @@
-* *Pyramid* or *Tile Set*
+* **Aperture**
+
+* **Pyramid** or **Tile Set**
 
   A *pyramid* is a group of tiles of a general area.  A pyramid is composed of several *levels*.
 
-* Level
+* **Level**
 
   A *level* of a *pyramid* is a group of abutting, non-overlapping tiles, all at the same resolution.  Theoretically, they should cover the entirety of the area of view of the pyramid, but in practice, blank tiles can be left out.
 
-* Tile
+* **Tile**
 
   A *tile* contains a two-dimensional array of *bins*, covering a contiguous, square area of the data domain.
 
-* Bin
+* **Bin**
 
   A *bin* is the smallest unit of the data set.  Each bin represents a given area of the input domain, and contains a summary of the data over that area.
 
-* Projection
+* **Projection**
 
   The *projection* is the transformation used between raw data values and coordinates used when picturing the data.  The two values we see most commonly are:
 
@@ -24,11 +26,11 @@
 
   Other possibilities might include logarithmic scaling, or scaling by the number of standard deviations from the mean.
 
-* Tiling Scheme
+* **Tiling Scheme**
 
   The *tiling scheme* refers to the way bins are arrange in tiles, and the way tiles are arranged across the data domain.  We typically use [TMS](http://wiki.osgeo.org/wiki/Tile_Map_Service_Specification#TileMap_Diagram) to specify the arrangement of tiles.  We arrange bins within a tile in the opposite Y direction (so that (0, 0) is the upper left corner, rather than the lower left), however, so as to better agree with graphics display systems.  Otherwise, we would need to flip tiles before displaying them.
 
-* Aggregation Function
+* **Aggregation Function**
 
   In order to transform raw data into tiles, the system needs to know how to combine data in a meaningful way.  We use an *aggregation function* to do this.  The *aggregation function* is merely a function that takes the data pairwise and somehow combines them.  Often, this is a simple sum, but minimum value, maximum value, average, and a host of other things are possible, including functions defined on non-numeric data.
 
