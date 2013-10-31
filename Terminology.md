@@ -35,4 +35,4 @@
   In order to transform raw data into tiles, the system needs to know how to combine data in a meaningful way.  We use an *aggregation function* to do this.  The *aggregation function* is merely a function that takes the data pairwise and somehow combines them.  Often, this is a simple sum, but minimum value, maximum value, average, and a host of other things are possible, including functions defined on non-numeric data.
 
 ----------
-[Up](Aperture-Mosaic)
+[Up](Aperture-Tile-Based-Visual-Analytics)
