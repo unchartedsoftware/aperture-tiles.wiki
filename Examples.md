@@ -28,8 +28,8 @@ display tiling.
 ## Creating the tile set
 
 We have already created a configuration file for binning the julia set data.
-It is in tile-generation/data/julia.bd.  Let's go over the sections of this 
-file.
+It is in tile-generation/data/julia.bd.  It is almost entirely ready for you 
+to run it.  Let's go over the sections of this file.
 
     # spark connection details
     spark.connection.url=local
@@ -45,7 +45,7 @@ Spark documentation for details.
     # general i/o properties
     oculus.tileio.type=file
     oculus.binning.name=tilesets/julia_-0.8_0.156
-    oculus.binning.source.location=file://datasets/julia_-0.8_0.156
+    oculus.binning.source.location=file:///datasets/julia_-0.8_0.156
     oculus.binning.separator=\t
 
 This section describes where the data comes from, and where the tile set 
@@ -54,7 +54,8 @@ for writing tiles - in this case, it writes tiles to the local file system.
 The second describes the location that module uses to write the files 
 within that system - in the case of the file system, just the subdirectory
 into which to put them.  The third gives the location from whence to get 
-the raw data, as a standard URL.  The fourth indicates what regular 
+the raw data, as a standard URL.  **You'll have to change parameter to match **
+**the directory structure on your file system**.  The fourth indicates what regular 
 expression to use to recognize the boundary between fields in the data set.
 
     # Describe the fields of this data set
@@ -105,3 +106,15 @@ levels (which correspond to looking at the data from a very broad
 perspective) to require far fewer resources than detailed levels, and it 
 is often possible, on even a modest cluster, to do a large number of 
 broad levels in the same time it takes to do one.
+
+Now that we have our configuration file described, it remains only to run 
+it.  To run it, just type:
+
+    scripts/spark-run com.oculusinfo.tilegen.examples.apps.CSVBinner -d data/julia.bd data/julia.bd
+
+The -d option tells it that the following file is "default properties file" -
+i.e., a base file.  Subsequent files are individual binning files.  In this 
+case, the two happen to be the same, of course.
+
+Running the tiling will take a while on a single-node cluster, like we've set
+it up to use (in the spark.connection.url line).
