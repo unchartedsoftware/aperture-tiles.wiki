@@ -119,3 +119,19 @@ case, the two happen to be the same, of course.
 
 Running the tiling will take a while on a single-node cluster, like we've set
 it up to use (in the spark.connection.url line).
+
+## Displaying the tiles
+
+The project should be set up already to display the tiles, just not where you 
+put them.  The files tile-service/src/main/resources/tile.properties and 
+tile-service/src/main/webapp/WEB-INF/web.xml tell the tile server where to look
+for its data.  We ship with it expected the data on the file system (as we 
+wrote it), but in d:/Data/.  You can either move your data there, or change the 
+location.  Then rebuild the tile service and the tile client, copy the war into 
+your favorite web server, and run it.  Assuming you're set up like we are, you
+would point your browser at http://localhost:8080/tile-client/map.html, and 
+voila! Instant julia set!
+
+Sadly, this last bit doesn't quite work yet - I've a bug to fix to let it display
+non-geographic data.  But as soon as I fix that bug, I'll upload the whole project,
+and you'll actually be able to follow these instructions!
