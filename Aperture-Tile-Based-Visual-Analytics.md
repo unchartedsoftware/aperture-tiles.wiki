@@ -1,5 +1,5 @@
 ## What is this?
-The Aperture-Tiles project aims to simplify understanding and characterization of large data sets.  Aperture Mosaic provides a single, consistent tool that can be used to visualize the data at all scales.  This tool can be used whether one needs a broad overview of the entire data set, or a detailed picture of a small section of the data.
+The Aperture-Tiles project aims to simplify understanding and characterization of large data sets.  Aperture-Tiles provides a single, consistent tool that can be used to visualize the data at all scales.  This tool can be used whether one needs a broad overview of the entire data set, or a detailed picture of a small section of the data.
 
 ## Why?
 Understanding the data one has in large data sets is a challenging process.  We are attempting to create a simple to use tool that allows one to examine the data visually, in summary, in detail, and everything in between.  We do this by applying a technique known as tiling.  Tiling comes from mapping applications, and has a number of benefits:
