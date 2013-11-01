@@ -54,9 +54,10 @@ for writing tiles - in this case, it writes tiles to the local file system.
 The second describes the location that module uses to write the files 
 within that system - in the case of the file system, just the subdirectory
 into which to put them.  The third gives the location from whence to get 
-the raw data, as a standard URL.  **You'll have to change parameter to match **
-**the directory structure on your file system**.  The fourth indicates what regular 
-expression to use to recognize the boundary between fields in the data set.
+the raw data, as a standard URL.  **You'll have to change this parameter to 
+match the directory structure on your file system**.  The fourth indicates 
+what regular expression to use to recognize the boundary between fields in 
+the data set.
 
     # Describe the fields of this data set
     # x coordinate
