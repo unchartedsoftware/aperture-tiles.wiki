@@ -131,7 +131,3 @@ location.  Then rebuild the tile service and the tile client, copy the war into
 your favorite web server, and run it.  Assuming you're set up like we are, you
 would point your browser at http://localhost:8080/tile-client/map.html, and 
 voila! Instant julia set!
-
-Sadly, this last bit doesn't quite work yet - I've a bug to fix to let it display
-non-geographic data.  But as soon as I fix that bug, I'll upload the whole project,
-and you'll actually be able to follow these instructions!
