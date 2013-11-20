@@ -1,3 +1,5 @@
+![Aperture Tiles Overview](https://raw.github.com/oculusinfo/wiki-assets/master/aperture-tiles/overview.png)
+
 ## Key points to include
 
 * The ratio of the resolution of any two successive levels of the pyramid must be a constant integer
