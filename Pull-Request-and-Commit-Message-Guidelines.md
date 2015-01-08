@@ -71,3 +71,28 @@ Description:
 
 ## Commit Messages
 
+Git convention is to format messages as such:
+
+```
+<subject>
+<blank line>
+<description>
+```
+
+**Subject:**
+
+One line description of change suitable for display via ```git log```.  Suggested soft limit of 50 characters since that is what git log will display without truncating, and many other tools are built around this assumption.
+
+**Description:**
+
+Multiline.  Details providing motivation for change, contrasts with previous behavior.  Should include references back to relevant issues using appropriate GitHub linking markdown syntax.
+
+**Example:**
+
+```
+remove log message generating exceptions
+
+Refs #1863. Debug logs referencing legend contents generate exceptions due to a 
+race condition tied to legend state fetch latency.  Moving the logs to the receiving 
+handler dumps state but doesn’t cause exceptions.
+```
