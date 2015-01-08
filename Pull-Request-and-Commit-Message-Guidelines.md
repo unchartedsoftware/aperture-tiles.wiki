@@ -43,7 +43,8 @@ The component is the portion of the software a given change impacts:
 Tags to add additional information not capture by type or component.
 * ```NOLOG``` - never included in any logs
 
-Short Description:
+**Short Description:**
+
 One line overview of the changes the PR encompasses.  Will be extracted into the change log so should be structured with that in mind.
 
 ### Description Details:
