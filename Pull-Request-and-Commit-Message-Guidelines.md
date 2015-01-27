@@ -7,20 +7,34 @@ The format is as follows:
 
 PR Subject:
 
-```[issue reference(s)][component][type][optional other tags] short description```
+```short description```
 
 PR Description:
 
 ```detailed description```
 
-### Subject Details
+```(Fixes|Refs) #issue```
+
+*Each PR should also have a* type *and* category *label applied.  More below.*
+
+### Subject:
+
+One line overview of the changes the PR encompasses.  Will be extracted into the change log so should be structured with that in mind.
+
+### Description:
+Expands on the subject, providing the context  for the commits associated with the PR. This section should also reference any PRs and issues that are relevant beyond that included in the subject, again using appropriate formatting.
+
 **Issue Reference(s)**
 
-The issue(s) this PR addresses, formatted such that GitHub recognizes them as links (see https://guides.github.com/features/mastering-markdown/#GitHub-flavored-markdown)
+An *optional* field capturing the issue(s) this PR addresses, formatted such that GitHub recognizes them as links (see https://guides.github.com/features/mastering-markdown/#GitHub-flavored-markdown).  The issue should be prepended by ```fixes```, which will also close the issue, or ```refs``` which allows the issue to be referenced but remain unclosed.
+
+### Labels
+
+Standard labels have been defined to provide detail used when creating the change log.  They fall into two categories - *TYPE* an *COMPONENT*.  **ONE of each category** should be applied to a PR.
 
 **Type**
 
-The type field is used to capture the nature of the change.  The following values are valid:
+The type captures the nature of the change:
 * ```feature``` - new features not already present
 * ```fix``` - fixes to already present features
 * ```doc``` - documentation changes
@@ -43,32 +57,31 @@ The component is the portion of the software a given change impacts:
 Tags to add additional information not capture by type or component.
 * ```NOLOG``` - never included in any logs
 
-**Short Description:**
-
-One line overview of the changes the PR encompasses.  Will be extracted into the change log so should be structured with that in mind.
-
-### Description Details:
-Expands on the subject, providing the context  for the commits associated with the PR. This section should also reference any PRs and issues that are relevant beyond that included in the subject, again using appropriate formatting.
-
 ### Examples
 
 Subject:
 
-```[#4934][server][feature] GPU rendered heatmap support```
+```GPU rendered heatmap support```
 
 Description:
 
-```Adds a new renderer to the server that uses the GPU to draw the tile contents into an offscreen buffer.  A subsequent pull request will be issued to integrate this functionality into the twitter topics client example.```
+```Adds a new renderer to the server that uses the GPU to draw the tile contents into an offscreen buffer.  A subsequent pull request will be issued to integrate this functionality into the twitter topics client example.
+refs #4934```
+
+*labelled with Server, Feature*
 
 ***
 
 Subject:
 
-```[#1001][tiling][fix][NOLOG] Remove redundant avg range check```
+```Remove redundant avg range check```
 
 Description:
 
-```Removes a redundant range check from the average double analytic.  This wasn't impacting performance in any noticeable way, but was unneccesary clutter.```
+```Removes a redundant range check from the average double analytic.  This wasn't impacting performance in any noticeable way, but was unneccesary clutter.
+fixes #1001```
+
+*labelled with Tiling, Fix, NOLOG*
 
 ## Commit Messages
 
